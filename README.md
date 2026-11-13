@@ -1,6 +1,6 @@
-# Kinatric android
+# Kinatric Android
 
-Repository licensing policy for future android development. No application code is included yet.
+Android software for the Kinatric robotics platform.
 
 ## License
 
